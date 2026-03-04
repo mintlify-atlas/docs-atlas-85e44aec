@@ -1,0 +1,146 @@
+{
+  "projectType": "saas",
+  "projectName": "TelemanAI",
+  "projectDescription": "AI-powered telemarketing and conversational campaign management platform",
+  "theme": "almond",
+  "primaryColor": "#4F46E5",
+  "lightColor": "#818CF8",
+  "darkColor": "#3730A3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "configuration"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/campaigns",
+              "features/contacts",
+              "features/voice-ai",
+              "features/dialer",
+              "features/analytics"
+            ]
+          },
+          {
+            "group": "User Management",
+            "pages": [
+              "user-management/authentication",
+              "user-management/roles",
+              "user-management/agents"
+            ]
+          },
+          {
+            "group": "Campaigns",
+            "pages": [
+              "campaigns/creating-campaigns",
+              "campaigns/voice-campaigns",
+              "campaigns/sms-campaigns",
+              "campaigns/scheduling",
+              "campaigns/leads"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/twilio",
+              "integrations/google-sheets",
+              "integrations/payment-gateways",
+              "integrations/sip-trunks"
+            ]
+          },
+          {
+            "group": "Subscriptions & Billing",
+            "pages": [
+              "billing/packages",
+              "billing/payment-gateways",
+              "billing/subscriptions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Campaigns",
+            "pages": [
+              "api/campaigns/list",
+              "api/campaigns/start",
+              "api/campaigns/leads"
+            ]
+          },
+          {
+            "group": "Subscriptions",
+            "pages": [
+              "api/subscriptions/check-expiry",
+              "api/subscriptions/limits",
+              "api/subscriptions/payment-history"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Administration",
+            "pages": [
+              "guides/deployment",
+              "guides/environment-setup",
+              "guides/database-setup",
+              "guides/queue-configuration"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "guides/custom-commands",
+              "guides/webhooks",
+              "guides/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered voice campaigns",
+    "SMS and voice broadcasting",
+    "Contact and lead management",
+    "Real-time dialer interface",
+    "Multi-provider integrations",
+    "Subscription and payment processing",
+    "Agent management system",
+    "Campaign analytics and reporting",
+    "Interactive Voice Response (IVR)",
+    "Google Sheets integration",
+    "SIP trunk support"
+  ],
+  "publicApiSurface": [
+    "POST /api/check-expiry",
+    "GET /api/user-subscription-data",
+    "GET /api/user-emails-limit",
+    "GET /api/user-sms-limit",
+    "POST /api/user-email-limit-decrement",
+    "POST /api/user-sms-limit-decrement",
+    "GET /api/user-campaign-list",
+    "GET /api/audio-campaign/{campaign_id}",
+    "GET /api/payment-histories",
+    "GET /api/user-restriction"
+  ]
+}
